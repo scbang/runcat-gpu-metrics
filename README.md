@@ -9,6 +9,19 @@ RunCat Neo's own [GPU sample](https://github.com/runcat-dev/RunCatNeo/tree/main/
 ## Install
 
 ```sh
+brew install scbang/tap/runcat-gpu-metrics
+runcat-gpu-metrics --once
+```
+
+1. In RunCat Neo, open Settings → Metrics → Custom Metrics, add a source, press `⌘⇧G` and choose `~/.runcat/gpu.json`.
+2. When the card appears, run `brew services start runcat-gpu-metrics`. It then starts at every login.
+3. To show usage in the menu bar, turn the source on in the Metrics Bar.
+
+### From source
+
+Install from a checkout instead. Use one method only, because both write to the same file.
+
+```sh
 brew install macmon
 ./install.sh
 ```

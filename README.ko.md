@@ -5,6 +5,19 @@
 ## 설치
 
 ```sh
+brew install scbang/tap/runcat-gpu-metrics
+runcat-gpu-metrics --once
+```
+
+1. RunCat Neo의 Settings → Metrics → Custom Metrics에서 소스 추가를 누르고 `⌘⇧G`로 `~/.runcat/gpu.json`을 고른다.
+2. 카드가 뜨면 `brew services start runcat-gpu-metrics`를 실행한다. 로그인할 때마다 자동으로 시작한다.
+3. 메뉴바에도 표시하려면 Metrics Bar에서 이 소스를 켠다.
+
+### 소스에서 설치
+
+저장소를 내려받아 설치할 수도 있다. 두 방법은 같은 파일에 쓰므로 하나만 쓴다.
+
+```sh
 brew install macmon
 ./install.sh
 ```
