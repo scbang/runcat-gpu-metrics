@@ -39,3 +39,7 @@ LaunchAgent plist의 `EnvironmentVariables`로 지정한다.
 launchctl bootout gui/$(id -u)/dev.runcat.gpu-metrics
 rm ~/Library/LaunchAgents/dev.runcat.gpu-metrics.plist
 ```
+
+## 라이선스
+
+[MIT](LICENSE)
