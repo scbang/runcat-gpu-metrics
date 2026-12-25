@@ -1,0 +1,4 @@
+#!/bin/sh
+# STUB_SAMPLE replaces the sample, to imitate a changed macmon schema.
+if [ -n "${STUB_SAMPLE:-}" ]; then echo "$STUB_SAMPLE"; exit 0; fi
+echo '{"gpu_power":12.5,"temp":{"gpu_temp_avg":55.4},"gpu_freq_mhz":900}'

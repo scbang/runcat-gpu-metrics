@@ -1,0 +1,2 @@
+#!/bin/sh
+echo '  "PerformanceStatistics" = {"Device Utilization %"=42,"Renderer Utilization %"=40,"Tiler Utilization %"=7,"In use system memory"=1073741824}'

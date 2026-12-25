@@ -28,7 +28,14 @@
 # ⚠ Never `rm` the output file — RunCat's security-scoped bookmark is tied to
 # that inode, and re-creating it means importing the source again by hand.
 
+version=1.0.0
+
 set -eu
+
+if [ "${1:-}" = "--version" ]; then
+    echo "$version"
+    exit 0
+fi
 
 # Byte semantics everywhere: the "°C" glyph is 2 bytes, and awk's padding must
 # agree with ${#snapshot} or the fixed-size write check fails.
